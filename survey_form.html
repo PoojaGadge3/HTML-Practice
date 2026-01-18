@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+  
+  <body>
+    <h1 id="title">Feedback Survay Form</h1>
+    <p id="description">Please let us know about your experience with our products. </p>
+    
+    <form id="survey-form">
+
+        <label id="name-label" for="name">Name</label>
+        <input id="name" type="text" name="name" placeholder="Please enter your name" required>
+        <br><br>
+      
+        <label id="email-label" for="email">Email</label>
+        <input id="email" type="email" name="name" placeholder="Please enter your email" required>
+        <br><br>
+
+        <label id="number-label" for="number">Age (optional)</label>
+        <input id="number" type="number" name="age" min=14 max=65 placeholder="Age">  
+        <br>
+        
+        <p>Which products did you buy from us?</p>
+        <input name="product" type="checkbox" value="moisturizer">Moisturizer
+        <input name="product" type="checkbox" value="face_wash">Face Wash
+        <input name="product" type="checkbox" value="cleanser">Cleanser
+        <input name="product" type="checkbox" value="Toner">Toner
+        <input name="product" type="checkbox" value="face_serum">Face Serum
+        <input name="product" type="checkbox" value="face_mask">Face Mask
+        <input name="product" type="checkbox" value="lip_scrub">Lip scrub
+        <input name="product" type="checkbox" value="lip_balm">Lip balm
+        <input name="product" type="checkbox" value="lip_mask">Lip Mask
+        <br><br>
+
+        <lable for="dropdown">Where did you buy our products?</lable>
+        <select id="dropdown" name="place">
+            <option value="">Select an option</option>
+            <option value="store">In store</option>
+            <option value="website">On our website</option>
+            <option value="third_party">On Third Party website</option>
+            </select>
+        <br>
+        
+        <p>How satisfied are you with the products?</p>
+        <input name="satisfaction" type="radio" value="high">Very Satisfied
+        <input name="satisfaction" type="radio" value="medium">Neutral
+        <input name="satisfaction" type="radio" value="low">Dissatisfied
+        <br><br>
+
+
+        <label for="review">Write your review</label><br>
+        <textarea id="review" name="review" placeholder="Enter your comments here"></textarea>
+        <br><br>
+
+        <button type="submit" id="submit">Submit</button>
+
+    </form>
+  </body>
+</html>
